@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon DHA Lahore | Boutique Luxury Hotel in DHA Phase 5</title>
+    <!-- Google Fonts: Cormorant Garamond for luxury editorial headings & Plus Jakarta Sans for clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF8F5',
+                        sand: '#F2EDE4',
+                        charcoal: '#1A1918',
+                        obsidian: '#121110',
+                        champagne: '#C5A059',
+                        champagneDark: '#A8843E',
+                        muted: '#6E6A64',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-ivory text-charcoal font-sans antialiased selection:bg-champagne selection:text-white overflow-x-hidden">
+
+    <!-- Sticky Glassmorphic Navigation -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-ivory/80 backdrop-blur-md border-b border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-9 h-9 rounded-full border border-champagne flex items-center justify-center bg-charcoal text-champagne transition-transform duration-300 group-hover:scale-105">
+                        <span class="font-serif text-xl font-semibold tracking-wider">D</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-xl sm:text-2xl font-semibold tracking-wide text-charcoal leading-none">DRAGON DHA</span>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-champagneDark font-medium mt-1">Lahore • Phase 5</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#hospitality" class="text-sm font-medium text-charcoal/80 hover:text-champagneDark transition-colors">Hospitality</a>
+                    <a href="#suites" class="text-sm font-medium text-charcoal/80 hover:text-champagneDark transition-colors">Rooms & Suites</a>
+                    <a href="#location" class="text-sm font-medium text-charcoal/80 hover:text-champagneDark transition-colors">DHA Phase 5</a>
+                    <a href="#booking" class="px-5 py-2.5 rounded-full bg-charcoal text-ivory text-sm font-medium hover:bg-champagneDark transition-all duration-300 shadow-sm">
+                        Reserve Stay
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-charcoal hover:bg-sand/70 transition-colors focus:outline-none">
+                    <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory/95 backdrop-blur-lg border-b border-charcoal/10 px-4 pt-2 pb-6 space-y-3">
+            <a href="#hospitality" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand">Hospitality & Ethos</a>
+            <a href="#suites" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand">Rooms & Suites</a>
+            <a href="#location" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-sand">Location & Neighborhood</a>
+            <div class="pt-2">
+                <a href="#booking" class="mobile-link block w-full text-center px-5 py-3.5 rounded-full bg-charcoal text-ivory text-base font-medium hover:bg-champagneDark transition-colors">
+                    Book Your Stay
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-obsidian">
+        <!-- Background Image with Warm Editorial Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img 
+                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=2000&q=85" 
+                onerror="this.src='https://placehold.co/1920x1080/1A1918/C5A059?text=Dragon+DHA+Lahore+Luxury+Suite'" 
+                alt="Dragon DHA Lahore Boutique Suite Interior" 
+                class="w-full h-full object-cover object-center opacity-55 scale-105 transition-transform duration-1000"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/65 to-obsidian/35"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/40"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 w-full">
+            <div class="max-w-2xl space-y-6 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-champagne/40">
+                    <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+                    <span class="text-xs uppercase tracking-[0.2em] text-ivory/90 font-medium">DHA Phase 5 • Lahore</span>
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-medium text-ivory leading-[1.1] tracking-tight">
+                    Quiet Luxury &amp; <br>
+                    <span class="italic text-champagne">Warm Hospitality</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-ivory/80 font-light leading-relaxed max-w-xl">
+                    An intimate sanctuary in the heart of Lahore’s premier residential enclave. Experience bespoke suites, artisanal comfort, and heartfelt Pakistani warmth tailored for discerning travelers.
+                </p>
+
+                <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#booking" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-champagne text-obsidian font-medium text-sm sm:text-base hover:bg-ivory transition-all duration-300 shadow-lg shadow-obsidian/30">
+                        <span>Reserve Your Suite</span>
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                    <a href="#suites" class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/10 backdrop-blur-md border border-ivory/25 text-ivory font-medium text-sm sm:text-base hover:bg-white/20 transition-all duration-300">
+                        Explore Rooms
+                    </a>
+                </div>
+
+                <!-- Key Trust Highlights -->
+                <div class="pt-8 grid grid-cols-3 gap-4 sm:gap-8 border-t border-ivory/15 max-w-lg">
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl text-champagne font-semibold">24/7</p>
+                        <p class="text-xs text-ivory/70 mt-0.5">Personal Concierge</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl text-champagne font-semibold">5 Min</p>
+                        <p class="text-xs text-ivory/70 mt-0.5">To Penta Square</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl text-champagne font-semibold">15 Min</p>
+                        <p class="text-xs text-ivory/70 mt-0.5">From Lahore Airport</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hospitality & Ethos Strip -->
+    <section id="hospitality" class="py-20 sm:py-28 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <!-- Left Image Collage -->
+                <div class="lg:col-span-6 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-charcoal/10 aspect-[4/3]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" 
+                            onerror="this.src='https://placehold.co/800x600/F2EDE4/1A1918?text=Artisanal+Hospitality'" 
+                            alt="Dragon DHA Lahore Warm Lounge & Suite Ambience" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-auto bg-ivory/95 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-charcoal/5 shadow-lg max-w-xs">
+                            <p class="font-serif text-lg font-semibold text-charcoal">Signature Lahori Welcome</p>
+                            <p class="text-xs text-muted mt-1 leading-relaxed">Complimentary artisanal Kashmiri chai &amp; fresh seasonal refreshments upon arrival.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Narrative -->
+                <div class="lg:col-span-6 space-y-6 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out delay-150">
+                    <span class="text-xs uppercase tracking-[0.25em] text-champagneDark font-semibold">The Dragon Ethos</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-medium text-charcoal leading-tight">
+                        Designed for Restful Stays &amp; Effortless Comfort
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed">
+                        Tucked away in a tranquil, tree-lined avenue of DHA Phase 5, Dragon DHA Lahore blends contemporary architectural refinement with the timeless grace of Pakistani hospitality. Every detail—from acoustic insulation and plush Egyptian cotton linens to curated ambient lighting—is crafted to feel like a private residence.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4">
+                        <div class="p-5 rounded-2xl bg-sand/70 border border-charcoal/5">
+                            <div class="w-10 h-10 rounded-xl bg-ivory flex items-center justify-center text-champagneDark mb-3 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-xl font-semibold text-charcoal">Bespoke Comfort</h3>
+                            <p class="text-xs text-muted mt-1.5 leading-relaxed">Orthopedic king mattresses, climate-zoned suites, and blackout drapery for deep rest.</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-sand/70 border border-charcoal/5">
+                            <div class="w-10 h-10 rounded-xl bg-ivory flex items-center justify-center text-champagneDark mb-3 shadow-sm">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-xl font-semibold text-charcoal">In-Suite Dining</h3>
+                            <p class="text-xs text-muted mt-1.5 leading-relaxed">Curated continental &amp; traditional Lahori breakfast served fresh to your room or terrace.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room & Stay Highlights -->
+    <section id="suites" class="py-20 sm:py-28 bg-sand/60 border-y border-charcoal/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <span class="text-xs uppercase tracking-[0.25em] text-champagneDark font-semibold">Curated Accommodations</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-medium text-charcoal mt-3">Rooms &amp; Boutique Suites</h2>
+                <p class="text-muted text-sm sm:text-base mt-4 leading-relaxed">
+                    Each sanctuary features high-speed fiber Wi-Fi, smart 55" entertainment, artisanal bath amenities, and complimentary gourmet breakfast.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: Deluxe King Room -->
+                <article class="group bg-ivory rounded-3xl overflow-hidden border border-charcoal/5 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-500 flex flex-col reveal opacity-0 translate-y-6">
+                    <div class="relative h-64 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" 
+                            onerror="this.src='https://placehold.co/600x450/1A1918/C5A059?text=Deluxe+King+Room'" 
+                            alt="Deluxe King Room at Dragon DHA Lahore" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-obsidian/80 backdrop-blur-md text-ivory text-xs font-medium">
+                            PKR 24,000 <span class="text-ivory/60">/ night</span>
+                        </div>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-champagneDark font-medium uppercase tracking-wider mb-2">
+                                <span>360 Sq. Ft.</span>
+                                <span>Up to 2 Guests</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-semibold text-charcoal">Deluxe King Room</h3>
+                            <p class="text-sm text-muted mt-2.5 leading-relaxed">
+                                Warm walnut accents, plush king bed, dedicated ergonomic work desk, and a spa-inspired rain shower bathroom.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">King Bed</span>
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Rain Shower</span>
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Breakfast Included</span>
+                            </div>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-charcoal/10">
+                            <button type="button" onclick="selectRoomAndScroll('Deluxe King Room')" class="w-full py-3 px-5 rounded-full border border-charcoal text-charcoal text-sm font-medium group-hover:bg-charcoal group-hover:text-ivory transition-colors duration-300">
+                                Select Deluxe Room
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2: Executive Suite (Featured) -->
+                <article class="group bg-ivory rounded-3xl overflow-hidden border-2 border-champagne/60 shadow-md hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500 flex flex-col reveal opacity-0 translate-y-6 delay-100">
+                    <div class="relative h-64 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80" 
+                            onerror="this.src='https://placehold.co/600x450/1A1918/C5A059?text=Executive+Suite'" 
+                            alt="Executive Suite at Dragon DHA Lahore" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-champagne text-obsidian text-[11px] uppercase tracking-wider font-semibold">
+                            Most Requested
+                        </div>
+                        <div class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-obsidian/80 backdrop-blur-md text-ivory text-xs font-medium">
+                            PKR 32,000 <span class="text-ivory/60">/ night</span>
+                        </div>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-champagneDark font-medium uppercase tracking-wider mb-2">
+                                <span>520 Sq. Ft.</span>
+                                <span>Up to 3 Guests</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-semibold text-charcoal">Executive Suite</h3>
+                            <p class="text-sm text-muted mt-2.5 leading-relaxed">
+                                Generous living lounge, Nespresso coffee bar, velvet seating, acoustic double-glazed windows, and city avenue views.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Private Lounge</span>
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Espresso Bar</span>
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Airport Pickup</span>
+                            </div>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-charcoal/10">
+                            <button type="button" onclick="selectRoomAndScroll('Executive Suite')" class="w-full py-3 px-5 rounded-full bg-charcoal text-ivory text-sm font-medium group-hover:bg-champagneDark transition-colors duration-300">
+                                Select Executive Suite
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3: Royal Signature Room -->
+                <article class="group bg-ivory rounded-3xl overflow-hidden border border-charcoal/5 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-500 flex flex-col reveal opacity-0 translate-y-6 delay-200">
+                    <div class="relative h-64 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=80" 
+                            onerror="this.src='https://placehold.co/600x450/1A1918/C5A059?text=Royal+Signature+Suite'" 
+                            alt="Royal Signature Suite at Dragon DHA Lahore" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-obsidian/80 backdrop-blur-md text-ivory text-xs font-medium">
+                            PKR 45,000 <span class="text-ivory/60">/ night</span>
+                        </div>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-champagneDark font-medium uppercase tracking-wider mb-2">
+                                <span>740 Sq. Ft.</span>
+                                <span>Up to 4 Guests</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-semibold text-charcoal">Royal Signature Suite</h3>
+                            <p class="text-sm text-muted mt-2.5 leading-relaxed">
+                                Top-floor corner sanctuary featuring a private balcony terrace, freestanding soaking tub, dining table, and butler service.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Private Terrace</span>
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Soaking Tub</span>
+                                <span class="px-3 py-1 rounded-full bg-sand text-charcoal/80 text-xs">Dedicated Butler</span>
+                            </div>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-charcoal/10">
+                            <button type="button" onclick="selectRoomAndScroll('Royal Signature Suite')" class="w-full py-3 px-5 rounded-full border border-charcoal text-charcoal text-sm font-medium group-hover:bg-charcoal group-hover:text-ivory transition-colors duration-300">
+                                Select Royal Suite
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Easy Booking & Inquiry Section -->
+    <section id="booking" class="py-20 sm:py-28 bg-obsidian text-ivory relative overflow-hidden">
+        <!-- Subtle Ambient Glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-champagne/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-champagne/5 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                <!-- Left Reservation Info -->
+                <div class="lg:col-span-5 space-y-6 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                    <span class="text-xs uppercase tracking-[0.25em] text-champagne font-semibold">Direct Reservations</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-medium text-ivory leading-tight">
+                        Plan Your Stay at <span class="italic text-champagne">Dragon DHA</span>
+                    </h2>
+                    <p class="text-ivory/75 text-sm sm:text-base leading-relaxed">
+                        Book directly with our front desk for guaranteed best rates, flexible check-in privileges, and personalized airport transfer arrangements in Lahore.
+                    </p>
+
+                    <div class="space-y-4 pt-4 border-t border-ivory/10">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-white/5 border border-champagne/30 flex items-center justify-center text-champagne shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-ivory/50">24/7 Concierge &amp; Desk</p>
+                                <p class="text-base text-ivory font-medium mt-0.5">+92 42 3718 5590 • +92 300 845 9920</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-white/5 border border-champagne/30 flex items-center justify-center text-champagne shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-ivory/50">Direct Inquiries</p>
+                                <p class="text-base text-ivory font-medium mt-0.5">reservations@dragondhalahore.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Booking Form -->
+                <div class="lg:col-span-7 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out delay-150">
+                    <div class="bg-charcoal/90 backdrop-blur-xl p-6 sm:p-10 rounded-3xl border border-ivory/10 shadow-2xl">
+                        <!-- Form State -->
+                        <form id="booking-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="guest-name" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Full Name *</label>
+                                    <input type="text" id="guest-name" name="guestName" required placeholder="e.g. Tariq Mahmood"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory placeholder-ivory/35 text-sm focus:outline-none focus:border-champagne transition-colors">
+                                </div>
+                                <div>
+                                    <label for="guest-phone" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Phone / WhatsApp *</label>
+                                    <input type="tel" id="guest-phone" name="guestPhone" required placeholder="+92 300 0000000"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory placeholder-ivory/35 text-sm focus:outline-none focus:border-champagne transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="checkin-date" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Check-In Date *</label>
+                                    <input type="date" id="checkin-date" name="checkin" required
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory text-sm focus:outline-none focus:border-champagne transition-colors [color-scheme:dark]">
+                                </div>
+                                <div>
+                                    <label for="checkout-date" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Check-Out Date *</label>
+                                    <input type="date" id="checkout-date" name="checkout" required
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory text-sm focus:outline-none focus:border-champagne transition-colors [color-scheme:dark]">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="room-type" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Suite Preference</label>
+                                    <select id="room-type" name="roomType"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory text-sm focus:outline-none focus:border-champagne transition-colors">
+                                        <option value="Executive Suite">Executive Suite (PKR 32,000/night)</option>
+                                        <option value="Deluxe King Room">Deluxe King Room (PKR 24,000/night)</option>
+                                        <option value="Royal Signature Suite">Royal Signature Suite (PKR 45,000/night)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="guests-count" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Guests</label>
+                                    <select id="guests-count" name="guests"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory text-sm focus:outline-none focus:border-champagne transition-colors">
+                                        <option value="1 Adult">1 Adult</option>
+                                        <option value="2 Adults" selected>2 Adults</option>
+                                        <option value="2 Adults, 1 Child">2 Adults, 1 Child</option>
+                                        <option value="Family / Group (3-4 Guests)">Family / Group (3–4 Guests)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="special-requests" class="block text-xs uppercase tracking-wider text-ivory/70 mb-2">Special Requests (Optional)</label>
+                                <textarea id="special-requests" name="requests" rows="2" placeholder="Airport transfer, late check-in, dietary preferences..."
+                                    class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-ivory/15 text-ivory placeholder-ivory/35 text-sm focus:outline-none focus:border-champagne transition-colors"></textarea>
+                            </div>
+
+                            <!-- Inline Validation Message Box -->
+                            <div id="form-error" class="hidden p-3.5 rounded-xl bg-red-950/70 border border-red-500/40 text-red-200 text-xs"></div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-full bg-champagne text-obsidian font-semibold text-sm sm:text-base hover:bg-ivory transition-all duration-300 shadow-lg">
+                                Request Instant Reservation
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Feedback Card (Hidden until submission) -->
+                        <div id="booking-confirmation" class="hidden text-center py-8 space-y-5">
+                            <div class="w-16 h-16 rounded-full bg-champagne/20 border border-champagne text-champagne flex items-center justify-center mx-auto">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <div class="space-y-2">
+                                <span class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Inquiry Received</span>
+                                <h3 class="font-serif text-3xl text-ivory">We Look Forward to Welcoming You</h3>
+                                <p id="confirmation-summary" class="text-sm text-ivory/75 max-w-md mx-auto leading-relaxed"></p>
+                            </div>
+                            <div class="pt-4">
+                                <button type="button" id="reset-booking-btn" class="px-6 py-2.5 rounded-full border border-ivory/25 text-ivory text-xs uppercase tracking-wider hover:bg-white/10 transition-colors">
+                                    Make Another Inquiry
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Neighborhood Section (DHA Phase 5, Lahore) -->
+    <section id="location" class="py-20 sm:py-28 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Neighborhood Highlights -->
+                <div class="lg:col-span-5 space-y-6 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                    <span class="text-xs uppercase tracking-[0.25em] text-champagneDark font-semibold">Prime Neighborhood</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-medium text-charcoal leading-tight">
+                        Situated in DHA Phase 5, Lahore
+                    </h2>
+                    <p class="text-muted text-sm sm:text-base leading-relaxed">
+                        Enjoy effortless connectivity to Lahore’s finest dining, designer retail, and corporate hubs while retreating to a serene, secure residential sector.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-sand/70 border border-charcoal/5">
+                            <div>
+                                <h3 class="font-medium text-charcoal text-sm">Penta Square &amp; Phase 5 Commercial</h3>
+                                <p class="text-xs text-muted mt-0.5">Cafes, fine dining &amp; boutique retail</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-ivory text-champagneDark text-xs font-semibold shrink-0">4 Mins</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-sand/70 border border-charcoal/5">
+                            <div>
+                                <h3 class="font-medium text-charcoal text-sm">Defence Raya Golf &amp; Country Club</h3>
+                                <p class="text-xs text-muted mt-0.5">Championship golf &amp; Fairways promenade</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-ivory text-champagneDark text-xs font-semibold shrink-0">8 Mins</span>
+                        </div>
+
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-sand/70 border border-charcoal/5">
+                            <div>
+                                <h3 class="font-medium text-charcoal text-sm">Allama Iqbal International Airport</h3>
+                                <p class="text-xs text-muted mt-0.5">Direct access via Lahore Ring Road</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-ivory text-champagneDark text-xs font-semibold shrink-0">15 Mins</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <p class="text-xs text-muted">
+                            <strong class="text-charcoal font-medium">Address:</strong> Sector C, DHA Phase 5, Lahore, Punjab, Pakistan
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Embedded Interactive Google Map centered on DHA Phase 5, Lahore -->
+                <div class="lg:col-span-7 reveal opacity-0 translate-y-6 transition-all duration-700 ease-out delay-150">
+                    <div class="rounded-3xl overflow-hidden border border-charcoal/10 shadow-xl bg-sand h-[380px] sm:h-[460px] relative">
+                        <iframe 
+                            title="Dragon DHA Lahore Location Map - DHA Phase 5, Lahore"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13612.84733555213!2d74.40265865!3d31.46336035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919089828344061%3A0x67085f6a6f598624!2sDha%20Phase%205%2C%20Lahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1710000000000!5m2!1sen!2s" 
+                            class="w-full h-full border-0"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clean Minimal Footer (Strictly containing only the required credit) -->
+    <footer class="bg-obsidian border-t border-ivory/10 py-8 px-4 text-center">
+        <p class="text-xs sm:text-sm tracking-widest uppercase text-ivory/70 font-medium">Designed by OneC Infinity</p>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Navigation Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('menu-icon-open');
+            const iconClose = document.getElementById('menu-icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    iconOpen.classList.add('hidden');
+                    iconClose.classList.remove('hidden');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    iconOpen.classList.remove('hidden');
+                    iconClose.classList.add('hidden');
+                }
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+
+            // 2. Smooth Scroll Reveal Animations via IntersectionObserver
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.remove('opacity-0', 'translate-y-6');
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: '0px 0px -40px 0px'
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 3. Set sensible default Check-In (Tomorrow) and Check-Out (Day after) dates
+            const checkinInput = document.getElementById('checkin-date');
+            const checkoutInput = document.getElementById('checkout-date');
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const dayAfter = new Date(today);
+            dayAfter.setDate(dayAfter.getDate() + 3);
+
+            const formatDate = (date) => date.toISOString().split('T')[0];
+            checkinInput.min = formatDate(today);
+            checkinInput.value = formatDate(tomorrow);
+            checkoutInput.min = formatDate(tomorrow);
+            checkoutInput.value = formatDate(dayAfter);
+
+            checkinInput.addEventListener('change', () => {
+                if (checkinInput.value) {
+                    const nextDay = new Date(checkinInput.value);
+                    nextDay.setDate(nextDay.getDate() + 1);
+                    checkoutInput.min = formatDate(nextDay);
+                    if (checkoutInput.value <= checkinInput.value) {
+                        checkoutInput.value = formatDate(nextDay);
+                    }
+                }
+            });
+
+            // 4. Interactive Booking Form Handling with Instant Feedback
+            const bookingForm = document.getElementById('booking-form');
+            const bookingConfirmation = document.getElementById('booking-confirmation');
+            const confirmationSummary = document.getElementById('confirmation-summary');
+            const formError = document.getElementById('form-error');
+            const resetBookingBtn = document.getElementById('reset-booking-btn');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formError.classList.add('hidden');
+
+                const name = document.getElementById('guest-name').value.trim();
+                const phone = document.getElementById('guest-phone').value.trim();
+                const checkin = checkinInput.value;
+                const checkout = checkoutInput.value;
+                const roomType = document.getElementById('room-type').value;
+                const guests = document.getElementById('guests-count').value;
+
+                if (!name || !phone || !checkin || !checkout) {
+                    formError.textContent = 'Please complete your name, phone number, and stay dates.';
+                    formError.classList.remove('hidden');
+                    return;
+                }
+
+                if (checkout <= checkin) {
+                    formError.textContent = 'Check-out date must be after your check-in date.';
+                    formError.classList.remove('hidden');
+                    return;
+                }
+
+                confirmationSummary.textContent = `Thank you, ${name}. Your reservation request for the ${roomType} (${guests}) from ${checkin} to ${checkout} has been logged. Our DHA Phase 5 concierge will contact you shortly on ${phone}.`;
+                bookingForm.classList.add('hidden');
+                bookingConfirmation.classList.remove('hidden');
+            });
+
+            resetBookingBtn.addEventListener('click', () => {
+                bookingConfirmation.classList.add('hidden');
+                bookingForm.classList.remove('hidden');
+            });
+        });
+
+        // Helper to pre-select a suite from the Room cards and scroll smoothly to booking
+        function selectRoomAndScroll(suiteName) {
+            const roomSelect = document.getElementById('room-type');
+            const bookingSection = document.getElementById('booking');
+            const bookingForm = document.getElementById('booking-form');
+            const bookingConfirmation = document.getElementById('booking-confirmation');
+
+            if (roomSelect) {
+                roomSelect.value = suiteName;
+            }
+            if (bookingConfirmation && !bookingConfirmation.classList.contains('hidden')) {
+                bookingConfirmation.classList.add('hidden');
+                bookingForm.classList.remove('hidden');
+            }
+            if (bookingSection) {
+                bookingSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+</body>
+</html>
